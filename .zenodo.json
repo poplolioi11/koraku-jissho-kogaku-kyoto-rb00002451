@@ -1,0 +1,39 @@
+{
+  "title": "《孔樂實症考學》影像轉錄初錄",
+  "upload_type": "dataset",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Chu, Chen-Yu",
+      "orcid": "0009-0003-9738-6914"
+    }
+  ],
+  "description": "<p>京都大學富士川文庫藏日本醫籍寫本。轉錄保留漢字、片假名、朱筆及可定位旁註，供研究歷史醫籍的文字與版面。</p><p>An image-linked transcription of a Japanese medical manuscript in the Fujikawa Collection, preserving kanji, katakana, red-ink annotations, and textual locations.</p><p>京都大學富士川文庫藏和大寫本一冊，コ/212，作者、抄年待核。本版納入第 3–108 幅，共 106 幅，館方來源合計 111 幅。第 1–2、109–111 幅在本版範圍之外。</p><p>原答保留 2614 個文字單位、1653 筆疑讀與 104 筆缺口。本版排除館藏後加標記 4 個單位。 AI 初錄、人工未校。</p><p>京都大學說明原資料經確認保護期屆滿後才製作並公開影像。此版依館方所述日本來源條件（查核日 2026-11-29）發布該寫本的忠實文字轉錄。 原始影像僅提供館方定位連結。著作權法保護的整理者原創說明與編排採 CC BY 4.0。</p>",
+  "keywords": [
+    "孔樂實症考學",
+    "古籍數位化",
+    "影像轉錄",
+    "diplomatic transcription",
+    "digital humanities",
+    "日本醫學史",
+    "日本寫本",
+    "朱筆",
+    "片假名",
+    "history of Japanese medicine",
+    "Japanese medical manuscripts",
+    "marginalia"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002451",
+      "scheme": "url",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/poplolioi11/koraku-jissho-kogaku-kyoto-rb00002451/releases/tag/v0.1.0",
+      "scheme": "url",
+      "relation": "isIdenticalTo"
+    }
+  ],
+  "license": "cc-by-4.0"
+}

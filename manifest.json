@@ -1,0 +1,48 @@
+{
+  "schema": "antique-public-release-manifest/1",
+  "dataset_id": "KYOTO-RB00002451",
+  "version": "0.1.0",
+  "status": "versioned-initial-transcription",
+  "files": {
+    ".zenodo.json": {
+      "sha256": "323f033222babb83f3240cecbeb2738fb4d4f334b916cce90097717a652680d3",
+      "bytes": 1918
+    },
+    "CITATION.cff": {
+      "sha256": "2d2424f3db317da7eee77314f0e6bcbb37c2351a757d8222180702eaccf3af2a",
+      "bytes": 845
+    },
+    "LICENSE.md": {
+      "sha256": "e4816dfdb899f85ce4c60a2cb65d9a8730a622e972751b730b2b90563162e5ab",
+      "bytes": 650
+    },
+    "PROVENANCE.md": {
+      "sha256": "193f4a7ecc1c217e08867dac3258ec2f2ec2e965e57885f8fff6cc773ee76524",
+      "bytes": 1214
+    },
+    "README.md": {
+      "sha256": "fa1dab9c92b054763a992d239271a928b706fe0182c17f154905e5bc34d208e2",
+      "bytes": 2550
+    },
+    "document.json": {
+      "sha256": "81bf90b30a6f2b200260a144c2846584eeb3154a8f4d4f02f272b6dbf0442a18",
+      "bytes": 1205758
+    },
+    "tei.sidecar.json": {
+      "sha256": "19e883fc2621c247107836e17aea70e4f237c4806c0508f74b7eac75ed2f5b72",
+      "bytes": 295215
+    },
+    "text.sidecar.json": {
+      "sha256": "90d64f5c48cea8728a7db9f6e7e61606f54d568f2160b8ba6039ab9112f818c5",
+      "bytes": 324416
+    },
+    "text.tei.xml": {
+      "sha256": "f5ccb9255cda4d1da1ed82cfd7fd27f872d10442e4e3f200e7fc8bd9a59846db",
+      "bytes": 227308
+    },
+    "text.txt": {
+      "sha256": "ba79565d19bbbf411ee312f04a97d7bf5e5c6fb6cc1eabbd616e12d84c4380e4",
+      "bytes": 128236
+    }
+  }
+}
