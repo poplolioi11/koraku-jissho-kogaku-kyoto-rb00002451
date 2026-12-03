@@ -2,7 +2,7 @@
   "cff-version": "1.2.0",
   "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
   "type": "dataset",
-  "title": "《孔樂實症考學》影像轉錄初錄",
+  "title": "孔樂實症考學(京都大學 RB00002451,寫本)轉錄 / Kōraku jisshō kōgaku [Japanese Manuscript on Clinical Observation]: Transcription",
   "version": "0.1.0",
   "authors": [
     {
@@ -13,19 +13,43 @@
     }
   ],
   "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "臨床觀察",
+    "Clinical Observation",
+    "日本寫本",
+    "Japanese Manuscripts",
     "孔樂實症考學",
+    "Kōraku jisshō kōgaku",
+    "RB00002451",
     "古籍數位化",
     "影像轉錄",
     "diplomatic transcription",
     "digital humanities",
-    "日本醫學史",
-    "日本寫本",
     "朱筆",
     "片假名",
-    "history of Japanese medicine",
     "Japanese medical manuscripts",
-    "marginalia"
+    "marginalia",
+    "Medical manuscripts",
+    "醫學寫本",
+    "Katakana",
+    "Manuscript annotations",
+    "手稿批註",
+    "日本醫學",
+    "Japanese medicine",
+    "醫學",
+    "Medicine"
   ],
   "url": "https://github.com/poplolioi11/koraku-jissho-kogaku-kyoto-rb00002451",
-  "date-released": "2026-11-29"
+  "date-released": "2026-11-29",
+  "doi": "10.5281/zenodo.24650935",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.24650934",
+      "description": "Zenodo series DOI for all versions"
+    }
+  ]
 }

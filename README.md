@@ -1,4 +1,4 @@
-# 《孔樂實症考學》影像轉錄初錄
+# 孔樂實症考學(京都大學 RB00002451,寫本)轉錄 / Kōraku jisshō kōgaku [Japanese Manuscript on Clinical Observation]: Transcription
 
 **v0.1.0 影像初錄・獨立校讀與人工校對待進行**
 
@@ -38,3 +38,15 @@ An image-linked transcription of a Japanese medical manuscript in the Fujikawa C
 ## 判讀範圍
 
 八幅沿用既有正文，僅補旁註及訓點。四幅依原答修復定位或欄位，保留原文字串。有定位的疑讀與西文缺口均留在資料。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.1.0 收錄 106 幅的 AI 影像初錄，逐幅獨立覆核待完成。
+
+引用請使用 [Zenodo 版本 DOI](https://doi.org/10.5281/zenodo.24650935)。系列入口為 [全版本 DOI](https://doi.org/10.5281/zenodo.24650934)。
+
+檔案完整性請依 [v0.1.0 固定發行包](https://github.com/poplolioi11/koraku-jissho-kogaku-kyoto-rb00002451/releases/tag/v0.1.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
