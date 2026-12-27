@@ -1,0 +1,17 @@
+{
+  "title": "孔樂實症考學",
+  "series": "10.5281/zenodo.24650934",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812181",
+  "source_zip_sha256": "d814e6f4759fb9b7a83ced521f3dce1f1aabbde08e9512edea31fafd39847b11",
+  "source_document_sha256": "db89348921704cf16625f17b797a6214c6426b60423fbf90371060e25b6ee9bc",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 3,
+  "pending": 0,
+  "units": 2626,
+  "pages": 111,
+  "characters": 43667
+}

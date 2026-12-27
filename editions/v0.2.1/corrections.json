@@ -1,0 +1,83 @@
+{
+  "title": "孔樂實症考學",
+  "series": "10.5281/zenodo.24650934",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812181",
+  "source_zip_sha256": "d814e6f4759fb9b7a83ced521f3dce1f1aabbde08e9512edea31fafd39847b11",
+  "source_document_sha256": "db89348921704cf16625f17b797a6214c6426b60423fbf90371060e25b6ee9bc",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "6efc44989bb9ce5aa364a4b67305953a5e3b015d6db0e6cf2f0bdcb296153ba7",
+      "page": 38,
+      "unit": "p038-c022",
+      "position": {
+        "old": [
+          18,
+          19
+        ],
+        "new": [
+          18,
+          19
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "欝",
+      "after": "閉",
+      "alternative": null,
+      "evidence": "塞前字外框左右分列，框內橫鉤及斜撇成才，合閉的省寫。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C002",
+      "source_image_sha256": "6efc44989bb9ce5aa364a4b67305953a5e3b015d6db0e6cf2f0bdcb296153ba7",
+      "page": 38,
+      "unit": "p038-c010",
+      "position": {
+        "old": [
+          12,
+          13
+        ],
+        "new": [
+          12,
+          13
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "必",
+      "after": "凶",
+      "alternative": null,
+      "evidence": "候前交叉短筆下有凵形長底，與必的斜貫筆不合。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C003",
+      "source_image_sha256": "6efc44989bb9ce5aa364a4b67305953a5e3b015d6db0e6cf2f0bdcb296153ba7",
+      "page": 38,
+      "unit": "p038-c019",
+      "position": {
+        "old": [
+          12,
+          13
+        ],
+        "new": [
+          12,
+          13
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "締",
+      "after": "結",
+      "alternative": null,
+      "evidence": "麗上左糸，右見士下口，吉形清楚。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}
